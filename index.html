@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101010">
+  <title>SHANTO PHONE FINDER</title>
+  <link rel="manifest" href="manifest.json">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body {
+      background: #101010;
+      color: #f8fafc;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    .card {
+      background: #1a1a1a;
+      padding: 26px 22px;
+      border-radius: 16px;
+      width: 100%;
+      max-width: 420px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+      border: 1px solid #2e2e2e;
+    }
+    h1 {
+      font-size: 1.4rem;
+      text-align: center;
+      margin-bottom: 20px;
+      color: #38bdf8;
+      letter-spacing: 0.5px;
+    }
+    label {
+      display: block;
+      font-size: 0.9rem;
+      color: #a1a1aa;
+      margin-bottom: 8px;
+    }
+    input {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid #3f3f46;
+      background: #101010;
+      color: #ffffff;
+      font-size: 1rem;
+      outline: none;
+      margin-bottom: 14px;
+    }
+    input:focus {
+      border-color: #38bdf8;
+    }
+    .btn-group {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 10px;
+      background: #0284c7;
+      color: #ffffff;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    button:hover {
+      background: #0369a1;
+    }
+    button.secondary {
+      background: #27272a;
+      border: 1px solid #3f3f46;
+    }
+    button.secondary:hover {
+      background: #3f3f46;
+    }
+    .result-box {
+      margin-top: 16px;
+      padding: 14px;
+      border-radius: 10px;
+      background: #101010;
+      border: 1px solid #2e2e2e;
+      font-size: 0.95rem;
+      line-height: 1.7;
+      display: none;
+    }
+    .valid {
+      color: #4ade80;
+      font-weight: 600;
+    }
+    .invalid {
+      color: #f87171;
+      font-weight: 600;
+    }
+    a.map-link {
+      display: inline-block;
+      margin-top: 6px;
+      color: #38bdf8;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>SHANTO PHONE FINDER</h1>
+    <label for="phone">মোবাইল নম্বর লিখুন:</label>
+    <input
+      id="phone"
+      type="tel"
+      placeholder="+8801XXXXXXXXX"
+    >
+    <div class="btn-group">
+      <button id="lookup">সার্চ করুন</button>
+      <button id="getLocation" class="secondary">বর্তমান লোকেশন দেখুন</button>
+    </div>
+
+    <div id="phoneResult" class="result-box"></div>
+    <div id="locationResult" class="result-box"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+  </html>
